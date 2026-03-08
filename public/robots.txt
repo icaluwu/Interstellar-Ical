@@ -1,0 +1,8 @@
+# robots.txt — Teuku Vaickal Rizki Irdian Portfolio
+# https://icaluwu.space
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://icaluwu.space/sitemap.xml

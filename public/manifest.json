@@ -1,0 +1,17 @@
+{
+  "name": "Teuku Vaickal Rizki Irdian — Portfolio",
+  "short_name": "Vaickal.dev",
+  "description": "Portfolio resmi Teuku Vaickal Rizki Irdian — SEO Specialist & Web Developer di Bekasi, Indonesia.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#00010a",
+  "theme_color": "#00010a",
+  "lang": "id-ID",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "any",
+      "type": "image/x-icon"
+    }
+  ]
+}
