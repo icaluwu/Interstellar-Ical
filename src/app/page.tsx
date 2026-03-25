@@ -116,7 +116,7 @@ Certified 2025 – 2028<br><br>
     angle: 4.5,
     tag: 'Portfolio',
     title: 'Projects',
-    content: `🌐 <a href="https://icaluwu.space" target="_blank"><strong>icaluwu.space</strong></a> — Personal portfolio (SvelteKit)<br><br>
+    content: `🌐 <a href="https://icaluwu.site" target="_blank"><strong>icaluwu.site</strong></a> — Personal portfolio (SvelteKit)<br><br>
 🛍️ <a href="https://alatujisaku.com" target="_blank"><strong>alatujisaku.com</strong></a> — Web &amp; Project Manager<br><br>
 ⚖️ <a href="https://bantulegal.web.id" target="_blank"><strong>bantulegal.web.id</strong></a> — WordPress Fullstack<br><br>
 🌍 <a href="https://viegroup.my.id" target="_blank"><strong>viegroup.my.id</strong></a> — WordPress Specialist<br><br>
@@ -221,7 +221,7 @@ export default function Home() {
         <article>
           <h3>Proyek Unggulan</h3>
           <ul>
-            <li><a href="https://icaluwu.space">icaluwu.space</a> — Portfolio pribadi (SvelteKit)</li>
+            <li><a href="https://icaluwu.site">icaluwu.site</a> — Portfolio pribadi (SvelteKit)</li>
             <li><a href="https://alatujisaku.com">alatujisaku.com</a> — Web &amp; Project Manager</li>
             <li><a href="https://bantulegal.web.id">bantulegal.web.id</a> — WordPress Fullstack</li>
             <li><a href="https://viegroup.my.id">viegroup.my.id</a> — WordPress Specialist</li>

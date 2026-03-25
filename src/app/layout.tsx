@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
-const BASE_URL = "https://icaluwu.space";
+const BASE_URL = "https://icaluwu.site";
 
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
